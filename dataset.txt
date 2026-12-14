@@ -1,0 +1,2 @@
+Deep learning optimization task.
+Per-layer GLR gating system implementation.

@@ -1,0 +1,19 @@
+Loading tokenizer from: oscowlai/Wiola360M...
+Tokenizing 2 dataset sentences from dataset.txt...
+
+[STARTING TRAINING] Running for 100 Epochs...
+============================================================
+Epoch 001/100 | Total Loss: 12.6287 (Base: 12.5772, Budget: 0.0515)
+Epoch 010/100 | Total Loss: 0.0505 (Base: 0.0000, Budget: 0.0505)
+Epoch 020/100 | Total Loss: 0.0493 (Base: 0.0000, Budget: 0.0493)
+Epoch 030/100 | Total Loss: 0.0481 (Base: 0.0000, Budget: 0.0481)
+Epoch 040/100 | Total Loss: 0.0466 (Base: 0.0000, Budget: 0.0465)
+Epoch 050/100 | Total Loss: 0.0447 (Base: 0.0000, Budget: 0.0447)
+Epoch 060/100 | Total Loss: 0.0423 (Base: 0.0000, Budget: 0.0422)
+Epoch 070/100 | Total Loss: 0.0392 (Base: 0.0000, Budget: 0.0392)
+Epoch 080/100 | Total Loss: 0.0356 (Base: 0.0000, Budget: 0.0356)
+Epoch 090/100 | Total Loss: 0.0314 (Base: 0.0000, Budget: 0.0313)
+Epoch 100/100 | Total Loss: 0.0270 (Base: 0.0001, Budget: 0.0268)
+============================================================
+Training phase finished. Creating structural trajectory graph plots...
+[SUCCESS] Deliverable asset 'gate_history_plot.png' compiled successfully.
